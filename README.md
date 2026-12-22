@@ -276,3 +276,7 @@ Do not present synthetic-data metrics as proof that the model is reliable for re
 - Restrict CORS to the deployed frontend origin.
 - Protect staff-only operations with server-side role checks.
 - Treat ML predictions as suggestions and require staff review.
+
+## Interview walkthrough
+
+For a simplified architecture, user workflow, ML explanation, evaluation limitations and interview questions, see [docs/INTERVIEW_GUIDE.md](docs/INTERVIEW_GUIDE.md).
